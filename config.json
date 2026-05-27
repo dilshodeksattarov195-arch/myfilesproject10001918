@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionuerify",
+        "uuid": 14333214,
+        "checksum": "1z29"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
